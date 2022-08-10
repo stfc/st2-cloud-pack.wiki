@@ -1,0 +1,5 @@
+# Automatic installs
+To setup StackStorm to auto install when commits are pushed to a branch use the following steps:
+1. Login to stackstorm via CLI
+2. Modify the 'branch' property in /opt/stackstorm/configs/git.yaml to be the desired branch e.g. `sudo vim /opt/stackstorm/configs/git.yaml`
+3. Run `sudo rm -rf /opt/stackstorm/packs/git/sensors/clones && sudo st2ctl reload --register-configs`
